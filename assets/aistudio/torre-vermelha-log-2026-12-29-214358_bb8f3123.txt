@@ -1,0 +1,50 @@
+============================================================
+TORRE VERMELHA — RELATÓRIO DE DIAGNÓSTICO (.TXT)
+============================================================
+Data/Hora: 2026-12-30T00:43:58.970Z
+Resumo rápido: [POUCOS DADOS] Jogue alguns segundos para medir o desempenho real.
+
+[1] DISPOSITIVO E MOTOR GRÁFICO
+Plataforma / UA: Linux armv81 | Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+Tela CSS: 1210x681 | Viewport CSS: 697x384 | Orientação: landscape-primary
+DPR tela: 1.587499976158142 | DPR efetivo WebGL: 1.59
+Toque: Sim (maxTouchPoints: 5)
+CPU (threads): 5 | Memória aprox.: 4 GB
+WebGL2: Sim | Software GL: Não
+GPU Renderer: Brave
+Anisotropia máx.: 16 | Sombras ativas: Sim
+
+[2] ESTADO ATUAL DA SESSÃO
+Estado: title | Andar: b1 (Setor B1)
+Vida: 100 | Abates: 0/6 | Inimigos ativos: 0
+Calor: +0% | Arma: ar04 | Tempo partida: 0 s
+
+[3] DESEMPENHO (SOMENTE FRAMES EM PARTIDA)
+Amostras: 0 | Tempo medido: 0 s
+FPS médio: 0 | FPS P5% (baixo): 0 | FPS P1% (piores 1%): 0
+Frame time (ms) — médio: 0 | P50: 0 | P95: 0 | P99: 0 | máx: 0
+Engasgos — >25ms: 0 | >33.4ms (<30fps): 0 | >50ms: 0 | >100ms: 0
+
+[4] DESEMPENHO E COMBATE POR ANDAR
+Nenhum andar jogado nesta sessão ainda.
+
+[5] CONTROLES DE TOQUE
+Movimentos de mira (drag): 0 | Drag médio: 0 px | Drag máx.: 0 px
+Entradas — Analógico: 0 | Disparo: 0 | ADS: 0 | Deslize: 0 | Cancelamentos: 0
+
+[6] CONTROLE FÍSICO (GAMEPAD API)
+Nenhum controle físico detectado nesta sessão.
+
+[7] CONFIGURAÇÕES ATIVAS
+Gráficos: preset=alto | escalaRes=1 | sombras=media | particulas=alto | neblina=normal | limiteFps=60 | modoEco=false
+Luzes/Efeitos: luzesDin=true | fumaca=true | laser=true | ragdoll=true | exposicao=1.12 | reflexos=0.34
+Câmera/Controles: fov=105 | fovDin=true | sensGeral=1 | sensAds=0.75 | deadzone=0.16 | acelToque=1 | miraAssist=true (1)
+HUD/Toque: presetHud=celular | escalaHud=0.9 | opacHud=0.9 | toqueModo=oculto | toqueEscala=1.1 | inverterLados=false
+
+[8] ERROS E ALERTAS CAPTURADOS
+Nenhum erro ou perda de contexto WebGL registrado.
+
+[9] ÚLTIMOS EVENTOS DE GAMEPLAY
+Nenhum evento registrado ainda.
+
+FIM DO RELATÓRIO
